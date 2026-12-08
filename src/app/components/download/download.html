@@ -11,37 +11,35 @@
         <h2 class="download-title">{{ 'download.title' | translate }}</h2>
         <p class="download-description">{{ 'download.description' | translate }}</p>
 
-        <div class="download-primary">
-          <a href="https://github.com/schulydev/Schuly/releases" target="_blank" rel="noopener" class="btn btn-primary">
-            <fa-icon [icon]="faAndroid" aria-hidden="true"></fa-icon>
-            {{ 'download.alt.apk' | translate }}
+        <div class="store-buttons">
+          <a href="https://play.google.com/store/apps/details?id=com.schuly.app" target="_blank" rel="noopener" class="store-badge store-badge--live" [attr.aria-label]="'download.googlePlayAria' | translate">
+            <fa-icon [icon]="faGooglePlay" class="store-badge-icon" aria-hidden="true"></fa-icon>
+            <span class="store-badge-text" aria-hidden="true">
+              <span class="store-badge-pre">{{ 'download.getItOn' | translate }}</span>
+              <span class="store-badge-name">{{ 'download.googlePlay' | translate }}</span>
+            </span>
           </a>
-          <a href="https://github.com/schulydev/Schuly/releases" target="_blank" rel="noopener" class="btn btn-secondary">
-            <fa-icon [icon]="faApple" aria-hidden="true"></fa-icon>
-            {{ 'download.alt.ipa' | translate }}
+          <a href="https://apps.apple.com/app/id6833512749" target="_blank" rel="noopener" class="store-badge store-badge--live" [attr.aria-label]="'download.appStoreAria' | translate">
+            <fa-icon [icon]="faApple" class="store-badge-icon" aria-hidden="true"></fa-icon>
+            <span class="store-badge-text" aria-hidden="true">
+              <span class="store-badge-pre">{{ 'download.appStorePre' | translate }}</span>
+              <span class="store-badge-name">{{ 'download.appStore' | translate }}</span>
+            </span>
           </a>
-          <a href="https://app.schuly.dev" class="btn btn-secondary">
-            <fa-icon [icon]="faGlobe" aria-hidden="true"></fa-icon>
-            {{ 'download.alt.web' | translate }}
+          <a href="https://app.schuly.dev" class="store-badge store-badge--live" [attr.aria-label]="'download.webAria' | translate">
+            <fa-icon [icon]="faGlobe" class="store-badge-icon" aria-hidden="true"></fa-icon>
+            <span class="store-badge-text" aria-hidden="true">
+              <span class="store-badge-pre">{{ 'download.webPre' | translate }}</span>
+              <span class="store-badge-name">{{ 'download.webName' | translate }}</span>
+            </span>
           </a>
         </div>
 
-        <div class="store-buttons">
-          <span class="store-badge" role="img" [attr.aria-label]="'download.appStoreAria' | translate">
-            <fa-icon [icon]="faApple" class="store-badge-icon" aria-hidden="true"></fa-icon>
-            <span class="store-badge-text" aria-hidden="true">
-              <span class="store-badge-pre">{{ 'download.comingSoon' | translate }}</span>
-              <span class="store-badge-name">{{ 'download.appStore' | translate }}</span>
-            </span>
-          </span>
-          <span class="store-badge" role="img" [attr.aria-label]="'download.googlePlayAria' | translate">
-            <fa-icon [icon]="faGooglePlay" class="store-badge-icon" aria-hidden="true"></fa-icon>
-            <span class="store-badge-text" aria-hidden="true">
-              <span class="store-badge-pre">{{ 'download.comingSoon' | translate }}</span>
-              <span class="store-badge-name">{{ 'download.googlePlay' | translate }}</span>
-            </span>
-          </span>
-        </div>
+        <p class="download-github">
+          {{ 'download.github' | translate }}
+          <a href="https://github.com/schulydev/Schuly/releases" target="_blank" rel="noopener"><fa-icon [icon]="faAndroid" aria-hidden="true"></fa-icon> {{ 'download.alt.apk' | translate }}</a>
+          <a href="https://github.com/schulydev/Schuly/releases" target="_blank" rel="noopener"><fa-icon [icon]="faApple" aria-hidden="true"></fa-icon> {{ 'download.alt.ipa' | translate }}</a>
+        </p>
 
         <p class="download-note">
           {{ 'download.note.prefix' | translate }}<br />{{ 'download.note.see' | translate }}<a href="https://docs.schuly.dev/SchulyServer/setup/self-hosting" target="_blank" rel="noopener">{{ 'download.note.linkText' | translate }}</a>{{ 'download.note.suffix' | translate }}

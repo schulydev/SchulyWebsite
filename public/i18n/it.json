@@ -179,23 +179,27 @@
   },
   "download": {
     "title": "Pronto a iniziare?",
-    "description": "Schuly è gratuita, e il suo codice sorgente è pubblico. Le ultime versioni per Android e iOS sono su GitHub; App Store e Google Play arriveranno presto.",
-    "comingSoon": "Presto disponibile",
+    "description": "Schuly è gratuita, e il suo codice sorgente è pubblico. Scarica l'app da Google Play o dall'App Store, o usala direttamente nel browser.",
     "appStore": "App Store",
     "googlePlay": "Google Play",
-    "appStoreAria": "App Store – presto disponibile",
-    "googlePlayAria": "Google Play – presto disponibile",
+    "appStoreAria": "Schuly sull'App Store",
+    "googlePlayAria": "Schuly su Google Play",
     "alt": {
       "apk": ".apk su GitHub",
-      "ipa": ".ipa su GitHub (sideload)",
-      "web": "Apri la web app"
+      "ipa": ".ipa su GitHub (sideload)"
     },
     "note": {
       "prefix": "L'app usa per impostazione predefinita il server Schuly. Vuoi gestire il tuo?",
       "see": "Consulta la ",
       "linkText": "guida al self-hosting",
       "suffix": "."
-    }
+    },
+    "getItOn": "Disponibile su",
+    "webPre": "Nel browser",
+    "webName": "Web app",
+    "webAria": "Apri Schuly nel browser",
+    "github": "Oppure direttamente da GitHub:",
+    "appStorePre": "Scarica su"
   },
   "footer": {
     "cols": {
