@@ -179,23 +179,27 @@
   },
   "download": {
     "title": "Pront da cumenzar?",
-    "description": "Schuly è gratuit, e ses code da funtauna è public. Las versiuns las pli novas per Android ed iOS chattas ti sin GitHub; App Store e Google Play suondan prest.",
-    "comingSoon": "Prest disponibel",
+    "description": "Schuly è gratuit, e ses code da funtauna è public. Chatta l'app sin Google Play u en l'App Store, u dovra ella directamain en il browser.",
     "appStore": "App Store",
     "googlePlay": "Google Play",
-    "appStoreAria": "App Store – prest disponibel",
-    "googlePlayAria": "Google Play – prest disponibel",
+    "appStoreAria": "Schuly en l'App Store",
+    "googlePlayAria": "Schuly sin Google Play",
     "alt": {
       "apk": ".apk sin GitHub",
-      "ipa": ".ipa sin GitHub (sideload)",
-      "web": "Avrir l'app web"
+      "ipa": ".ipa sin GitHub (sideload)"
     },
     "note": {
       "prefix": "L'app utilisescha tenor standard il server Schuly. Vuls ti manar tes agen?",
       "see": "Guarda las ",
       "linkText": "instrucziuns per il self-hosting",
       "suffix": "."
-    }
+    },
+    "getItOn": "Disponibel sin",
+    "webPre": "En il browser",
+    "webName": "App web",
+    "webAria": "Avrir Schuly en il browser",
+    "github": "U directamain da GitHub:",
+    "appStorePre": "Chargiar en l'"
   },
   "footer": {
     "cols": {

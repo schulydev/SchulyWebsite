@@ -97,14 +97,6 @@
   text-wrap: pretty;
 }
 
-.download-primary {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.75rem;
-  margin-bottom: 1.5rem;
-}
-
 .store-buttons {
   display: flex;
   flex-wrap: wrap;
@@ -122,6 +114,26 @@
   border: 1px dashed var(--border-strong);
   color: var(--text-dim);
   cursor: default;
+}
+
+// A store the app is live in: solid and clickable, unlike the dashed "coming soon" badge.
+.store-badge--live {
+  border: 1px solid var(--border-strong);
+  background: var(--text);
+  color: var(--bg);
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+
+  .store-badge-pre {
+    color: inherit;
+    opacity: 0.75;
+  }
+
+  &:hover {
+    transform: translateY(-1px);
+    opacity: 0.9;
+  }
 }
 
 .store-badge-icon {
@@ -143,6 +155,28 @@
 .store-badge-name {
   font-size: 0.9375rem;
   font-weight: 600;
+}
+
+.download-github {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.35rem 1rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.875rem;
+  color: var(--text-mute);
+
+  a {
+    color: var(--text-dim);
+    text-decoration: underline;
+    text-decoration-color: var(--border-strong);
+    text-underline-offset: 3px;
+
+    &:hover {
+      color: var(--text);
+    }
+  }
 }
 
 .download-note {
@@ -172,12 +206,6 @@
 
   .download-title {
     text-wrap: balance;
-  }
-
-  .download-primary {
-    flex-direction: column;
-    align-items: stretch;
-    width: 100%;
   }
 
   // Side by side at equal width when they fit, otherwise full width like the buttons.

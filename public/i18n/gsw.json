@@ -179,23 +179,27 @@
   },
   "download": {
     "title": "Bisch parat?",
-    "description": "Schuly isch gratis, und de Quellcode isch öffentlich. Di neuschte Builds für Android und iOS findsch uf GitHub; App Store und Google Play chömed no.",
-    "comingSoon": "Chunnt bald",
+    "description": "Schuly isch gratis, und de Quellcode isch öffentlich. Hol der d App bi Google Play oder im App Store, oder bruuch si diräkt im Browser.",
     "appStore": "App Store",
     "googlePlay": "Google Play",
-    "appStoreAria": "App Store – chunnt bald",
-    "googlePlayAria": "Google Play – chunnt bald",
+    "appStoreAria": "Schuly im App Store",
+    "googlePlayAria": "Schuly bi Google Play",
     "alt": {
       "apk": ".apk uf GitHub",
-      "ipa": ".ipa uf GitHub (Sideload)",
-      "web": "Web-App uftue"
+      "ipa": ".ipa uf GitHub (Sideload)"
     },
     "note": {
       "prefix": "D App bruucht standardmässig de Schuly-Server. Wotsch din eigete betriibe?",
       "see": "Lueg d ",
       "linkText": "Aaleitig zum Sälber-Hoschte",
       "suffix": " aa."
-    }
+    },
+    "getItOn": "Jetzt bi",
+    "webPre": "Im Browser",
+    "webName": "Web-App",
+    "webAria": "Schuly im Browser uftue",
+    "github": "Oder diräkt vo GitHub:",
+    "appStorePre": "Lad im"
   },
   "footer": {
     "cols": {

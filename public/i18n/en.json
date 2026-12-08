@@ -179,23 +179,27 @@
   },
   "download": {
     "title": "Ready to get started?",
-    "description": "Schuly is free, and its source code is public. Get the latest Android and iOS builds on GitHub; App Store and Google Play listings are coming soon.",
-    "comingSoon": "Coming soon",
+    "description": "Schuly is free, and its source code is public. Get the app on Google Play or the App Store, or use it right in your browser.",
     "appStore": "App Store",
     "googlePlay": "Google Play",
-    "appStoreAria": "App Store — coming soon",
-    "googlePlayAria": "Google Play — coming soon",
+    "appStoreAria": "Schuly on the App Store",
+    "googlePlayAria": "Schuly on Google Play",
     "alt": {
       "apk": ".apk on GitHub",
-      "ipa": ".ipa on GitHub (sideload)",
-      "web": "Open the web app"
+      "ipa": ".ipa on GitHub (sideload)"
     },
     "note": {
       "prefix": "The app uses the Schuly server by default. Want to run your own?",
       "see": "See the ",
       "linkText": "self-hosting guide",
       "suffix": "."
-    }
+    },
+    "getItOn": "Get it on",
+    "webPre": "In your browser",
+    "webName": "Web app",
+    "webAria": "Open Schuly in your browser",
+    "github": "Or straight from GitHub:",
+    "appStorePre": "Download on the"
   },
   "footer": {
     "cols": {
