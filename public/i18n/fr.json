@@ -97,6 +97,7 @@
       "helplyQ": "Quand est mon prochain examen ?",
       "helplyA": "Mardi à 09:20 : mathématiques en salle A 1.03.",
       "pushTitle": "Nouvelle note",
+      "pushNow": "maintenant",
       "subjects": {
         "math": "Mathématiques",
         "german": "Allemand",

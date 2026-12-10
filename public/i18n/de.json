@@ -97,6 +97,7 @@
       "helplyQ": "Wann ist meine nächste Prüfung?",
       "helplyA": "Am Dienstag um 09:20: Mathematik in Zimmer A 1.03.",
       "pushTitle": "Neue Note",
+      "pushNow": "jetzt",
       "subjects": {
         "math": "Mathematik",
         "german": "Deutsch",
