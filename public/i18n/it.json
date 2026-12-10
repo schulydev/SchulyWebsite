@@ -97,6 +97,7 @@
       "helplyQ": "Quando è il mio prossimo esame?",
       "helplyA": "Martedì alle 09:20: matematica in aula A 1.03.",
       "pushTitle": "Nuovo voto",
+      "pushNow": "ora",
       "subjects": {
         "math": "Matematica",
         "german": "Tedesco",

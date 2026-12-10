@@ -97,6 +97,7 @@
       "helplyQ": "When is my next exam?",
       "helplyA": "On Tuesday at 09:20: maths in room A 1.03.",
       "pushTitle": "New grade",
+      "pushNow": "now",
       "subjects": {
         "math": "Maths",
         "german": "German",
