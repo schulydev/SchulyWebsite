@@ -187,7 +187,7 @@
     "googlePlayAria": "Schuly bei Google Play",
     "alt": {
       "apk": ".apk auf GitHub",
-      "ipa": ".ipa auf GitHub (Sideload)"
+      "ipa": ".ipa auf GitHub"
     },
     "note": {
       "prefix": "Die App nutzt standardmässig den Schuly-Server. Du willst deinen eigenen betreiben?",
