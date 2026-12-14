@@ -114,9 +114,6 @@ import { LegalPageBase } from './legal-page-base';
               <li><strong>Inaktive Konten:</strong> werden nach 12 Monaten ohne Nutzung gelöscht, nach einer Warnung per E-Mail, wenn du eine bestätigte Adresse hast.</li>
               <li><strong>Helply:</strong> 30 Tage nach deiner letzten Aktivität in der Unterhaltung.</li>
               <li><strong>Aktivität von KI-Apps:</strong> 30 Tage.</li>
-              <li><strong>Sicherheitsprotokoll:</strong> 1 Jahr. <strong>Server-Protokolle:</strong> in der Grösse begrenzt und laufend überschrieben. Inhalte von Anfragen werden nicht protokolliert.</li>
-              <li><strong>Sicherungskopien:</strong> höchstens 30 Tage.</li>
-              <li><strong>Microsoft-Inhalte im Web:</strong> Die Web-App hält E-Mails und Chats kurz im Arbeitsspeicher des Servers (Listen bis etwa 70 Minuten, eine E-Mail bis 2 Stunden, Ordnernamen bis 25 Stunden) und unverschlüsselt in deinem Browser. Der Browser-Speicher wird bei der Abmeldung gelöscht. Melde dich auf geteilten Computern deshalb immer ab.</li>
             </ul>
 
             <h2>9. Sicherheit</h2>
@@ -154,14 +151,6 @@ import { LegalPageBase } from './legal-page-base';
               gelöscht wurde, ohne E-Mail und ohne Inhalte. Deine Konten bei der Schule und bei Microsoft bleiben bestehen.
               Die App zu deinstallieren löscht dein Konto nicht. Im privaten Modus gibt es kein Konto: Mit
               <strong>Abmelden</strong> entfernst du deine Daten von deinem Gerät.
-            </p>
-
-            <h2>12. Beschwerde und Änderungen</h2>
-            <p>
-              Schreib uns zuerst. Du kannst dich auch beim <strong>Eidgenössischen Datenschutz- und
-              Öffentlichkeitsbeauftragten (EDÖB)</strong>, Feldeggweg 1, 3003 Bern, beschweren
-              (<a href="https://www.edoeb.admin.ch" target="_blank" rel="noopener">edoeb.admin.ch</a>). Es gilt die hier
-              veröffentlichte Fassung mit dem oben genannten Datum.
             </p>
           } @else {
             <h2>1. Who we are and who Schuly is for</h2>
@@ -258,9 +247,6 @@ import { LegalPageBase } from './legal-page-base';
               <li><strong>Inactive accounts:</strong> deleted after 12 months without use, after an email warning if you have a confirmed address.</li>
               <li><strong>Helply:</strong> 30 days after your last activity in the conversation.</li>
               <li><strong>AI app activity:</strong> 30 days.</li>
-              <li><strong>Security log:</strong> 1 year. <strong>Server logs:</strong> limited in size and continually overwritten. Request contents aren't logged.</li>
-              <li><strong>Backups:</strong> 30 days at most.</li>
-              <li><strong>Microsoft content on the web:</strong> the web app keeps mail and chats briefly in the server's memory (lists up to about 70 minutes, one mail up to 2 hours, folder names up to 25 hours) and unencrypted in your browser. The browser storage is deleted when you sign out, so always sign out on shared computers.</li>
             </ul>
 
             <h2>9. Security</h2>
@@ -296,14 +282,6 @@ import { LegalPageBase } from './legal-page-base';
               that the account was deleted for up to 1 year, without your email or any content. Your school and Microsoft
               accounts stay as they are. Uninstalling the app doesn't delete your account. Private mode has no account: use
               <strong>Sign out</strong> to remove your data from your device.
-            </p>
-
-            <h2>12. Complaints and changes</h2>
-            <p>
-              Contact us first. You may also complain to the <strong>Federal Data Protection and Information Commissioner
-              (FDPIC)</strong>, Feldeggweg 1, 3003 Bern
-              (<a href="https://www.edoeb.admin.ch" target="_blank" rel="noopener">edoeb.admin.ch</a>). The version published here
-              with the date above applies.
             </p>
           }
         </div>
