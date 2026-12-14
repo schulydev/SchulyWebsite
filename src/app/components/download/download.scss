@@ -209,14 +209,33 @@
     text-wrap: balance;
   }
 
-  // Side by side at equal width when they fit, otherwise full width like the buttons.
+  // The two stores side by side, the web app full width below.
   .store-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     width: 100%;
   }
 
   .store-badge {
-    flex: 1 1 0;
-    min-width: max-content;
+    min-width: 0;
     justify-content: center;
+    gap: 0.5rem;
+    padding-inline: 0.6rem;
+    white-space: nowrap;
+
+    &:last-child {
+      grid-column: 1 / -1;
+    }
+  }
+
+  .store-badge-name {
+    font-size: 0.875rem;
+  }
+}
+
+// Too narrow for two store names side by side.
+@media (max-width: 359px) {
+  .store-buttons {
+    grid-template-columns: 1fr;
   }
 }
