@@ -10,7 +10,8 @@
     min-height: 100dvh;
     display: flex;
     align-items: center;
-    padding-block: calc(65px + 1rem) 1rem; // the router scrolls the section to the very top, under the 65 px header
+    padding-block: calc(65px + 1rem) 1rem; // the section sits at the very top, under the 65 px header
+    scroll-margin-top: -88px; // cancels the page-wide scroll-padding-top; the padding above already clears the header
 
     > .container {
       width: 100%;
@@ -200,7 +201,7 @@
 
 @media (max-width: 640px) {
   .download-card {
-    padding: 3.5rem 1.25rem 3rem;
+    padding: 2.25rem 1.25rem 2rem;
     border-radius: 22px;
   }
 
