@@ -16,7 +16,6 @@ import { LegalPageBase } from './legal-page-base';
           @if (showEn()) {
             <h2>Operator</h2>
             <p>
-              <strong>Niclas Erismann</strong><br />
               Switzerland
             </p>
 
@@ -25,9 +24,6 @@ import { LegalPageBase } from './legal-page-base';
               Email: <a href="mailto:legal&#64;schuly.dev">legal&#64;schuly.dev</a><br />
               GitHub: <a href="https://github.com/schulydev" target="_blank" rel="noopener">github.com/schulydev</a>
             </p>
-
-            <h2>Responsible for content</h2>
-            <p>Niclas Erismann.</p>
 
             <h2>Disclaimer</h2>
             <p>
@@ -74,7 +70,6 @@ import { LegalPageBase } from './legal-page-base';
             }
             <h2>Anbieter</h2>
             <p>
-              <strong>Niclas Erismann</strong><br />
               Schweiz
             </p>
 
@@ -83,9 +78,6 @@ import { LegalPageBase } from './legal-page-base';
               E-Mail: <a href="mailto:legal&#64;schuly.dev">legal&#64;schuly.dev</a><br />
               GitHub: <a href="https://github.com/schulydev" target="_blank" rel="noopener">github.com/schulydev</a>
             </p>
-
-            <h2>Verantwortlich für den Inhalt</h2>
-            <p>Niclas Erismann.</p>
 
             <h2>Haftungsausschluss</h2>
             <p>
